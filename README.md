@@ -18,6 +18,11 @@ A Python project to analyze student marks and visualize results using graphs.
 2. Navigate to project folder
 3. Run:
    python student_analyzer.py
+## Output Example
+- Average Marks
+- Highest scorer
+- Lowest scorer
+- Graphical charts (Bar + Pie)
 
 ## Project Purpose
 This project demonstrates:
